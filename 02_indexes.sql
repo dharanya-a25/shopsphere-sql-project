@@ -1,0 +1,13 @@
+CREATE INDEX idx_orders_customer     ON orders(customer_id);
+CREATE INDEX idx_orders_date         ON orders(order_date);
+CREATE INDEX idx_orders_status       ON orders(status);
+CREATE INDEX idx_items_order         ON order_items(order_id);
+CREATE INDEX idx_items_product       ON order_items(product_id);
+CREATE INDEX idx_products_category   ON products(category_id);
+CREATE INDEX idx_products_supplier   ON products(supplier_id);
+CREATE INDEX idx_payments_order      ON payments(order_id);
+CREATE INDEX idx_reviews_product     ON reviews(product_id);
+CREATE INDEX idx_inv_product_date    ON inventory_movements(product_id, movement_date);
+CREATE INDEX idx_sessions_started    ON web_sessions(started_at);
+CREATE INDEX idx_events_session      ON web_events(session_id, event_type);
+CREATE INDEX idx_customers_signup    ON customers(signup_date);
